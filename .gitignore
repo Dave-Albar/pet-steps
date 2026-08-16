@@ -1,0 +1,13 @@
+# 依赖（云函数部署时由微信开发者工具在函数目录内安装）
+node_modules/
+!tools/mock-cloud/node_modules/
+tools/mock-cloud/node_modules/*
+!tools/mock-cloud/node_modules/wx-server-sdk/
+
+# 本地工作目录（保留冒烟测试契约）
+work/*
+!work/smoke-demo.js
+
+# 系统与编辑器
+.DS_Store
+*.log

@@ -1,0 +1,16 @@
+<view class="page">
+  <view class="balance-bar">
+    粮币 {{balance}} · 食物袋：普通 ×{{foodBag.normal_food}} / 高级 ×{{foodBag.premium_food}}
+  </view>
+  <view class="item" wx:for="{{items}}" wx:key="id">
+    <view class="item-info">
+      <text class="item-name">{{item.name}}</text>
+      <text class="item-desc">{{item.desc}}</text>
+    </view>
+    <view class="item-buy">
+      <button class="btn" data-id="{{item.id}}" bindtap="onBuyCurrency">{{item.price}} 粮币</button>
+      <button wx:if="{{showPay}}" class="btn pay" data-id="{{item.id}}" bindtap="onBuyPay">¥{{item.payPriceYuan}} 付费</button>
+      <text wx:else class="ios-note">iOS 暂不支持付费</text>
+    </view>
+  </view>
+</view>

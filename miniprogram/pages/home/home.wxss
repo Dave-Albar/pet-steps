@@ -1,0 +1,74 @@
+.page {
+  padding: 32rpx;
+}
+.pet-card {
+  background: #fff;
+  border-radius: 24rpx;
+  padding: 40rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.pet-emoji {
+  font-size: 120rpx;
+}
+.pet-name {
+  font-size: 40rpx;
+  font-weight: 600;
+  margin-top: 16rpx;
+}
+.pet-mood {
+  font-size: 26rpx;
+  color: #888;
+  margin-top: 8rpx;
+}
+.bar {
+  width: 100%;
+  height: 20rpx;
+  background: #eee;
+  border-radius: 10rpx;
+  margin-top: 24rpx;
+  overflow: hidden;
+}
+.bar-inner {
+  height: 100%;
+  background: #07c160;
+  border-radius: 10rpx;
+}
+.pet-stat {
+  font-size: 24rpx;
+  color: #666;
+  margin-top: 16rpx;
+}
+.section {
+  margin-top: 32rpx;
+}
+.section-title {
+  font-size: 28rpx;
+  color: #666;
+}
+.actions {
+  display: flex;
+  gap: 16rpx;
+  margin-top: 16rpx;
+}
+.btn {
+  background: #07c160;
+  color: #fff;
+  border-radius: 40rpx;
+  font-size: 28rpx;
+  margin: 0;
+}
+.btn.ghost {
+  background: #fff;
+  color: #07c160;
+  border: 2rpx solid #07c160;
+  margin-top: 32rpx;
+}
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  color: #666;
+  font-size: 26rpx;
+  margin-top: 24rpx;
+}

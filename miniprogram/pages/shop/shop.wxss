@@ -1,0 +1,50 @@
+.page {
+  padding: 24rpx 32rpx;
+}
+.balance-bar {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 20rpx 24rpx;
+  color: #666;
+  font-size: 26rpx;
+}
+.item {
+  background: #fff;
+  border-radius: 24rpx;
+  padding: 32rpx;
+  margin-top: 24rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.item-name {
+  font-size: 32rpx;
+  font-weight: 600;
+}
+.item-desc {
+  color: #999;
+  font-size: 26rpx;
+  display: block;
+  margin-top: 8rpx;
+}
+.item-buy {
+  display: flex;
+  flex-direction: column;
+  gap: 12rpx;
+  align-items: flex-end;
+}
+.btn {
+  background: #07c160;
+  color: #fff;
+  border-radius: 40rpx;
+  font-size: 26rpx;
+  margin: 0;
+  padding: 0 32rpx;
+}
+.btn.pay {
+  background: #ff9800;
+}
+.ios-note {
+  color: #bbb;
+  font-size: 24rpx;
+}

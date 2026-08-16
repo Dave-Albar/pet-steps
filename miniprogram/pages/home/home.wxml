@@ -1,0 +1,27 @@
+<view class="page" wx:if="{{!loading && pet}}">
+  <view class="pet-card">
+    <text class="pet-emoji">{{pet.species === 'cat' ? '🐱' : '🐶'}}</text>
+    <text class="pet-name">{{pet.name}}</text>
+    <text class="pet-mood">心情：{{pet.moodText}}</text>
+    <view class="bar">
+      <view class="bar-inner" style="width: {{pet.satiety}}%"></view>
+    </view>
+    <text class="pet-stat">饱食度 {{pet.satiety}}/100 · 累计步数 {{pet.totalSteps}}</text>
+  </view>
+
+  <view class="section">
+    <text class="section-title">喂食</text>
+    <view class="actions">
+      <button wx:if="{{foodBag.normal_food > 0}}" class="btn" data-id="normal_food" bindtap="onFeed">喂普通粮 ×{{foodBag.normal_food}}</button>
+      <button wx:if="{{foodBag.premium_food > 0}}" class="btn" data-id="premium_food" bindtap="onFeed">喂高级粮 ×{{foodBag.premium_food}}</button>
+      <button wx:if="{{!foodBag.normal_food && !foodBag.premium_food}}" class="btn" bindtap="goShop">去商店买粮</button>
+    </view>
+  </view>
+
+  <view class="info-row">
+    <text>今日步数 {{today.steps}}</text>
+    <text>粮币 {{balance}}</text>
+  </view>
+  <button class="btn ghost" bindtap="goSteps">去同步步数</button>
+</view>
+<view wx:else class="page"><text>{{loading ? '加载中…' : '无宠物数据'}}</text></view>

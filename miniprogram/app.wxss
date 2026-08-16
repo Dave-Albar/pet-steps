@@ -1,0 +1,6 @@
+/** app.wxss - 全局样式（最小化，页面样式就近管理） */
+page {
+  background: #f6f6f6;
+  font-size: 28rpx;
+  color: #333;
+}

@@ -1,0 +1,10 @@
+{
+  "name": "pet-steps-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "description": "步数养宠 MVP 工作区（微信原生小程序 + 云开发）",
+  "scripts": {
+    "test": "node --test $(find cloudfunctions miniprogram -name '*.test.js')",
+    "mock": "NODE_PATH=\"$PWD/tools/mock-cloud/node_modules\" node tools/mock-cloud/scenario.js"
+  }
+}

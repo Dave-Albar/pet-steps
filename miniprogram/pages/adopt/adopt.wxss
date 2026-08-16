@@ -1,0 +1,43 @@
+.page {
+  padding: 48rpx 32rpx;
+}
+.title {
+  font-size: 32rpx;
+  font-weight: 600;
+}
+.species-row {
+  display: flex;
+  gap: 24rpx;
+  margin-top: 32rpx;
+}
+.species {
+  flex: 1;
+  background: #fff;
+  border: 2rpx solid #eee;
+  border-radius: 24rpx;
+  padding: 32rpx 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8rpx;
+}
+.species.selected {
+  border-color: #07c160;
+  background: #f0faf4;
+}
+.emoji {
+  font-size: 80rpx;
+}
+.name-input {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 24rpx;
+  margin-top: 32rpx;
+  font-size: 30rpx;
+}
+.btn {
+  background: #07c160;
+  color: #fff;
+  border-radius: 44rpx;
+  margin-top: 48rpx;
+}

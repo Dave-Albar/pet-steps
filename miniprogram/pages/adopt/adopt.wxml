@@ -1,0 +1,23 @@
+<view class="page">
+  <text class="title">选择你的宠物</text>
+  <view class="species-row">
+    <view
+      wx:for="{{speciesOptions}}"
+      wx:key="id"
+      class="species {{species === item.id ? 'selected' : ''}}"
+      data-id="{{item.id}}"
+      bindtap="onSpecies"
+    >
+      <text class="emoji">{{item.emoji}}</text>
+      <text>{{item.label}}</text>
+    </view>
+  </view>
+  <input
+    class="name-input"
+    placeholder="给宠物起个名字（最多 12 字）"
+    maxlength="12"
+    value="{{name}}"
+    bindinput="onName"
+  />
+  <button class="btn" bindtap="onAdopt" disabled="{{!canAdopt}}">领养</button>
+</view>

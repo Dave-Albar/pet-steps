@@ -1,0 +1,42 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/steps/steps",
+    "pages/shop/shop",
+    "pages/adopt/adopt"
+  ],
+  "window": {
+    "backgroundColor": "#F6F6F6",
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#F6F6F6",
+    "navigationBarTitleText": "步数养宠",
+    "navigationBarTextStyle": "black"
+  },
+  "permission": {
+    "scope.werun": {
+      "desc": "用于同步你的微信运动步数，为宠物换取食物"
+    }
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#07c160",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/home/home",
+        "text": "宠物"
+      },
+      {
+        "pagePath": "pages/steps/steps",
+        "text": "步数"
+      },
+      {
+        "pagePath": "pages/shop/shop",
+        "text": "商店"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json",
+  "style": "v2"
+}
